@@ -4,7 +4,9 @@ A small Litestar service that signs users in with Telegram via [OpenID Connect](
 
 The point of the repo is to show the OIDC integration end-to-end: BotFather setup, JWT verification against Telegram's JWKS, the user/account schema, and where the cookie session fits in. It's a PoC, not a framework.
 
-[![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=github-actions&logoColor=white)](.github/workflows/ci.yaml)
+Article (in Russian): [«Логин через Telegram по-новому: разбираем OIDC-флоу oauth.telegram.org и собираем его на Python»](https://habr.com/ru/articles/1033632/).
+
+[![CI](https://github.com/andy-takker/tg-auth/actions/workflows/ci.yaml/badge.svg?branch=master)](https://github.com/andy-takker/tg-auth/actions/workflows/ci.yaml?query=branch%3Amaster)
 [![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/release/python-3130/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
